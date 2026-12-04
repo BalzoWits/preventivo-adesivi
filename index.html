@@ -163,7 +163,9 @@ details.listino td{padding:2px 14px 2px 0}
     <ul class="files" id="files"></ul>
 
     <!-- impostazioni fisse del foglio A4 (non modificabili dall'utente) -->
-    <input type="hidden" id="s-bordo" value="4">
+    <div class="row" style="margin-top:16px">
+      <label class="f">Distanza contorno nero (mm)<input type="number" id="s-bordo" value="4" min="0" max="20" step="0.5" inputmode="decimal"></label>
+    </div>
     <input type="hidden" id="s-linea" value="0.5">
     <input type="hidden" id="s-gap" value="2">
     <input type="hidden" id="s-marg" value="10">
